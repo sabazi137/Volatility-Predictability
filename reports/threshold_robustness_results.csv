@@ -1,0 +1,73 @@
+model,predictor,target,regime,observations,RMSE,MAE,threshold_percentile
+Unconditional baseline,,future_vol_5d,calm,792,0.05950790368431514,0.05012187485856786,0.7
+Unconditional baseline,,future_vol_5d,turbulent,85,0.21670693663190277,0.10677234182495354,0.7
+Regime-specific baseline,,future_vol_5d,calm,792,0.052938221043331825,0.04032128149860243,0.7
+Regime-specific baseline,,future_vol_5d,turbulent,85,0.2064316459441345,0.13890334121856526,0.7
+Regression,volatility_5d,future_vol_5d,calm,792,0.055786583936003845,0.04270568335466698,0.7
+Regression,volatility_5d,future_vol_5d,turbulent,85,0.2031970627893521,0.12266033323668024,0.7
+Regression,volatility_20d,future_vol_5d,calm,792,0.0535236985274351,0.041450473677201886,0.7
+Regression,volatility_20d,future_vol_5d,turbulent,85,0.22015835637856804,0.13595282922932878,0.7
+Unconditional baseline,,future_vol_20d,calm,792,0.05046747777263366,0.0416845882462149,0.7
+Unconditional baseline,,future_vol_20d,turbulent,85,0.17183185295543954,0.09912997195027787,0.7
+Regime-specific baseline,,future_vol_20d,calm,792,0.03993333537149163,0.02704282425475111,0.7
+Regime-specific baseline,,future_vol_20d,turbulent,85,0.15657488420974597,0.12580568097371744,0.7
+Regression,volatility_5d,future_vol_20d,calm,792,0.045001676252026515,0.035136553587797964,0.7
+Regression,volatility_5d,future_vol_20d,turbulent,85,0.1748194499148023,0.11552413308862859,0.7
+Regression,volatility_20d,future_vol_20d,calm,792,0.0437626422562692,0.033135511417040055,0.7
+Regression,volatility_20d,future_vol_20d,turbulent,85,0.1772202787300884,0.13592067910549482,0.7
+Unconditional baseline,,future_vol_60d,calm,792,0.05831411550538916,0.04603982356553646,0.7
+Unconditional baseline,,future_vol_60d,turbulent,85,0.08079593990320702,0.06116509052135363,0.7
+Regime-specific baseline,,future_vol_60d,calm,792,0.05303421800452994,0.03439282281471171,0.7
+Regime-specific baseline,,future_vol_60d,turbulent,85,0.08705446308387167,0.08379952079872757,0.7
+Regression,volatility_5d,future_vol_60d,calm,792,0.05517012833057961,0.040311325731779764,0.7
+Regression,volatility_5d,future_vol_60d,turbulent,85,0.0962850871494018,0.07531571243197795,0.7
+Regression,volatility_20d,future_vol_60d,calm,792,0.05451089507066586,0.0391054977156172,0.7
+Regression,volatility_20d,future_vol_60d,turbulent,85,0.10203096460790151,0.09053810873185342,0.7
+Unconditional baseline,,future_vol_5d,calm,816,0.05908271417168525,0.04971791452903684,0.75
+Unconditional baseline,,future_vol_5d,turbulent,61,0.2544011993363456,0.1344648473346351,0.75
+Regime-specific baseline,,future_vol_5d,calm,816,0.05203571191459591,0.04013455088716583,0.75
+Regime-specific baseline,,future_vol_5d,turbulent,61,0.23261535154454432,0.15720661598450472,0.75
+Regression,volatility_5d,future_vol_5d,calm,816,0.05610535093361034,0.043176508833651886,0.75
+Regression,volatility_5d,future_vol_5d,turbulent,61,0.23628868363281874,0.1478196448156415,0.75
+Regression,volatility_20d,future_vol_5d,calm,816,0.05365822231509375,0.04161935059467853,0.75
+Regression,volatility_20d,future_vol_5d,turbulent,61,0.25733196899026,0.17087500904228123,0.75
+Unconditional baseline,,future_vol_20d,calm,816,0.05174190818483924,0.04184208666067519,0.75
+Unconditional baseline,,future_vol_20d,turbulent,61,0.1959553082307897,0.11962457035516177,0.75
+Regime-specific baseline,,future_vol_20d,calm,816,0.04207263989288972,0.027975822301793428,0.75
+Regime-specific baseline,,future_vol_20d,turbulent,61,0.16768125266499012,0.13494552201909374,0.75
+Regression,volatility_5d,future_vol_20d,calm,816,0.04674983231071642,0.03592881825208478,0.75
+Regression,volatility_5d,future_vol_20d,turbulent,61,0.19910742159110575,0.13655386984210227,0.75
+Regression,volatility_20d,future_vol_20d,calm,816,0.045703761306314,0.034033872123595155,0.75
+Regression,volatility_20d,future_vol_20d,turbulent,61,0.20171082480950964,0.16434332972801863,0.75
+Unconditional baseline,,future_vol_60d,calm,816,0.058109153202528595,0.045925576936109574,0.75
+Unconditional baseline,,future_vol_60d,turbulent,61,0.08987582229344718,0.06864429800581189,0.75
+Regime-specific baseline,,future_vol_60d,calm,816,0.05325009402589283,0.035541623620801745,0.75
+Regime-specific baseline,,future_vol_60d,turbulent,61,0.09048490905964045,0.0874035072889676,0.75
+Regression,volatility_5d,future_vol_60d,calm,816,0.05524438924635863,0.04062700722401338,0.75
+Regression,volatility_5d,future_vol_60d,turbulent,61,0.10775495263825824,0.08486504330316053,0.75
+Regression,volatility_20d,future_vol_60d,calm,816,0.05460213386119532,0.03949213164476653,0.75
+Regression,volatility_20d,future_vol_60d,turbulent,61,0.11490829881718495,0.10560186903027655,0.75
+Unconditional baseline,,future_vol_5d,calm,842,0.06978549040022754,0.05167015685313721,0.8
+Unconditional baseline,,future_vol_5d,turbulent,35,0.27753155785087935,0.15045433922186482,0.8
+Regime-specific baseline,,future_vol_5d,calm,842,0.06521758218842309,0.04309194721500732,0.8
+Regime-specific baseline,,future_vol_5d,turbulent,35,0.2518441974854878,0.17079404036466342,0.8
+Regression,volatility_5d,future_vol_5d,calm,842,0.06680410775165455,0.04555707479914931,0.8
+Regression,volatility_5d,future_vol_5d,turbulent,35,0.2516640601975596,0.16828493031800995,0.8
+Regression,volatility_20d,future_vol_5d,calm,842,0.0642756126706263,0.04378225056480905,0.8
+Regression,volatility_20d,future_vol_5d,turbulent,35,0.28835667504030404,0.21486030460764635,0.8
+Unconditional baseline,,future_vol_20d,calm,842,0.06834538502913015,0.04631949708601487,0.8
+Unconditional baseline,,future_vol_20d,turbulent,35,0.13025951350141113,0.06969214172432273,0.8
+Regime-specific baseline,,future_vol_20d,calm,842,0.06390966187701459,0.03447569857009811,0.8
+Regime-specific baseline,,future_vol_20d,turbulent,35,0.11873142329780785,0.0978839806012616,0.8
+Regression,volatility_5d,future_vol_20d,calm,842,0.06319661567350766,0.04047876351317803,0.8
+Regression,volatility_5d,future_vol_20d,turbulent,35,0.15481657270616606,0.10184522502781468,0.8
+Regression,volatility_20d,future_vol_20d,calm,842,0.061977536077861634,0.038784398730263465,0.8
+Regression,volatility_20d,future_vol_20d,turbulent,35,0.1649335827059437,0.14686054386802685,0.8
+Unconditional baseline,,future_vol_60d,calm,842,0.060819581428187296,0.04749179234501188,0.8
+Unconditional baseline,,future_vol_60d,turbulent,35,0.061766173511950066,0.04784239439199829,0.8
+Regime-specific baseline,,future_vol_60d,calm,842,0.057271004271887534,0.038782863276804955,0.8
+Regime-specific baseline,,future_vol_60d,turbulent,35,0.08379335857611746,0.08181309058852747,0.8
+Regression,volatility_5d,future_vol_60d,calm,842,0.05779149279026608,0.0422285704515897,0.8
+Regression,volatility_5d,future_vol_60d,turbulent,35,0.10508564455167273,0.07919854902997636,0.8
+Regression,volatility_20d,future_vol_60d,calm,842,0.05714335898693663,0.04129323303235065,0.8
+Regression,volatility_20d,future_vol_60d,turbulent,35,0.11817899310785561,0.11138260627820346,0.8
