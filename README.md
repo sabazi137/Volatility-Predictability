@@ -65,7 +65,13 @@ To examine sensitivity to the regime definition, three alternative thresholds ar
 - 75th percentile
 - 80th percentile
 
-### 3. Measuring Future Volatility
+## 3. Project Purpose
+
+This project was developed as part of the University of Michigan's **Michigan Finance and Mathematics Society (MFAMS)**. Its purpose is to explore a quantitative finance research question using real-world financial market data, statistical analysis, and empirical forecasting methods.
+
+Beyond investigating the relationship between historical and future market volatility, the project provided an opportunity to develop practical skills in data collection, Python programming, statistical modeling, and quantitative research. The broader goal was to approach a financial question through mathematical reasoning, experimentation, and critical evaluation of empirical results.
+
+### 4. Measuring Future Volatility
 
 Future realized volatility is calculated over three forecasting horizons:
 
@@ -81,7 +87,7 @@ This produces three outcome variables:
 - `future_vol_20d`
 - `future_vol_60d`
 
-### 4. Exploratory Analysis
+### 5. Exploratory Analysis
 
 Before evaluating out-of-sample forecasts, the project examines the relationship between historical and future volatility through:
 
@@ -91,7 +97,7 @@ Before evaluating out-of-sample forecasts, the project examines the relationship
 
 These analyses provide an initial understanding of how volatility persistence differs across market conditions and forecasting horizons.
 
-### 5. Out-of-Sample Forecasting
+### 6. Out-of-Sample Forecasting
 
 The dataset is divided chronologically into training and testing samples, with approximately 70% allocated to training and 30% to testing.
 
@@ -284,6 +290,13 @@ volatility-predictability/
 ├── requirements.txt
 └── README.md
 ```
+## AI-Assisted Development
+
+AI tools were incorporated throughout the development of this project to support the programming, research, and analytical processes. They were used to assist with code development, explain programming concepts, troubleshoot implementation issues, and explore alternative approaches to data analysis and statistical modeling.
+
+The development process was iterative: AI-generated suggestions were reviewed, tested, and refined to ensure that the resulting implementation was consistent with the project's research objectives and methodological assumptions. Particular attention was given to understanding the underlying calculations, evaluating model performance, and identifying potential limitations in the analysis.
+
+This approach provided an opportunity to explore the practical role of AI in quantitative research and software development while emphasizing the importance of critical thinking, independent reasoning, and validation of computational results.
 
 ## Tools and Technologies
 
