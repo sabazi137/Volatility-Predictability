@@ -1,5 +1,11 @@
 # The Regime Dependence of Volatility Predictability
 
+## Abstract
+
+This project investigates whether historical market volatility provides different levels of predictive information across calm and turbulent market regimes. Using daily SPY price data from 2015 through 2026, the analysis examines the relationship between trailing realized volatility and future realized volatility over 5-, 20-, and 60-trading-day horizons.
+
+The project combines exploratory statistical analysis with out-of-sample forecasting experiments to evaluate whether volatility predictability varies across market conditions. It also examines the sensitivity of the results to alternative definitions of turbulent market regimes. The findings suggest that historical volatility is generally more strongly associated with future volatility during turbulent periods, although this relationship does not consistently translate into superior out-of-sample forecasting performance.
+
 ## Research Question
 
 **How does the predictive power of historical market volatility vary across calm and turbulent market regimes, and how does this relationship change across forecasting horizons?**
