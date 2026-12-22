@@ -25,11 +25,11 @@ The analysis uses daily price data for the **SPDR S&P 500 ETF Trust (SPY)** as a
 
 Adjusted closing prices are used to calculate daily percentage returns:
 
-\[
+$$
 r_t = \frac{P_t-P_{t-1}}{P_{t-1}}
-\]
+$$
 
-where \(P_t\) represents the adjusted closing price on trading day \(t\).
+where $P_t$ represents the adjusted closing price on trading day $t$.
 
 ## Methodology
 
@@ -42,11 +42,11 @@ Historical volatility is calculated using rolling standard deviations of daily r
 
 Both measures are annualized using:
 
-\[
+$$
 \sigma_{t,h} = SD(r_{t-h+1},\ldots,r_t)\sqrt{252}
-\]
+$$
 
-where \(h\) represents the lookback window and 252 approximates the number of trading days in a year.
+where $h$ represents the lookback window and 252 approximates the number of trading days in a year.
 
 ### 2. Defining Market Regimes
 
@@ -73,7 +73,7 @@ Future realized volatility is calculated over three forecasting horizons:
 - **20 trading days**
 - **60 trading days**
 
-For each observation at time \(t\), future volatility is the annualized standard deviation of returns occurring over the subsequent \(h\) trading days.
+For each observation at time $t$, future volatility is the annualized standard deviation of returns occurring over the subsequent $h$ trading days.
 
 This produces three outcome variables:
 
@@ -120,13 +120,13 @@ Each model is evaluated separately on calm and turbulent testing observations.
 
 Forecasting performance is measured using:
 
-\[
+$$
 RMSE = \sqrt{\frac{1}{n}\sum_{i=1}^{n}(y_i-\hat{y}_i)^2}
-\]
+$$
 
-\[
+$$
 MAE = \frac{1}{n}\sum_{i=1}^{n}|y_i-\hat{y}_i|
-\]
+$$
 
 Lower RMSE and MAE indicate better forecasting accuracy.
 
